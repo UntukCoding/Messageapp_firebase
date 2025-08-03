@@ -1,0 +1,208 @@
+{
+  "project_info": {
+    "project_number": "406462804785",
+    "project_id": "untukcoding-1a3ef",
+    "storage_bucket": "untukcoding-1a3ef.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:406462804785:android:515449aebd3c60bc8fb610",
+        "android_client_info": {
+          "package_name": "com.example.chatapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "406462804785-5km76mtipq6c850kll48tuihsijdb829.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.chatapp",
+            "certificate_hash": "c3d190400f36774cd14e0d09765502b9b8cfc82f"
+          }
+        },
+        {
+          "client_id": "406462804785-dre8hugk7ei36v5n6j2k1ei85dg7bkkd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDh6Bn4cj0g3W3ODz80pmGQ8JldlCAkSBA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "406462804785-dre8hugk7ei36v5n6j2k1ei85dg7bkkd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:406462804785:android:986b077c0282fb6f8fb610",
+        "android_client_info": {
+          "package_name": "com.example.cloneui"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "406462804785-dre8hugk7ei36v5n6j2k1ei85dg7bkkd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDh6Bn4cj0g3W3ODz80pmGQ8JldlCAkSBA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "406462804785-dre8hugk7ei36v5n6j2k1ei85dg7bkkd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:406462804785:android:c61c0528b02085268fb610",
+        "android_client_info": {
+          "package_name": "com.example.googlesignin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "406462804785-3ejtnk7aqbmfni5nn22d3244924td6bc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.googlesignin",
+            "certificate_hash": "c3d190400f36774cd14e0d09765502b9b8cfc82f"
+          }
+        },
+        {
+          "client_id": "406462804785-dre8hugk7ei36v5n6j2k1ei85dg7bkkd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDh6Bn4cj0g3W3ODz80pmGQ8JldlCAkSBA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "406462804785-dre8hugk7ei36v5n6j2k1ei85dg7bkkd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:406462804785:android:876d8c043c831d1b8fb610",
+        "android_client_info": {
+          "package_name": "com.example.loginfirebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "406462804785-dre8hugk7ei36v5n6j2k1ei85dg7bkkd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDh6Bn4cj0g3W3ODz80pmGQ8JldlCAkSBA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "406462804785-dre8hugk7ei36v5n6j2k1ei85dg7bkkd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:406462804785:android:7fb6392bd35eb3338fb610",
+        "android_client_info": {
+          "package_name": "com.example.machinelearningflutter"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "406462804785-dre8hugk7ei36v5n6j2k1ei85dg7bkkd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDh6Bn4cj0g3W3ODz80pmGQ8JldlCAkSBA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "406462804785-dre8hugk7ei36v5n6j2k1ei85dg7bkkd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:406462804785:android:734fb1d168e8460f8fb610",
+        "android_client_info": {
+          "package_name": "com.example.messageapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "406462804785-10na2qqs7p6v8uot4afh1ac90mp8s62r.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.messageapp",
+            "certificate_hash": "c3d190400f36774cd14e0d09765502b9b8cfc82f"
+          }
+        },
+        {
+          "client_id": "406462804785-dre8hugk7ei36v5n6j2k1ei85dg7bkkd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDh6Bn4cj0g3W3ODz80pmGQ8JldlCAkSBA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "406462804785-dre8hugk7ei36v5n6j2k1ei85dg7bkkd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
