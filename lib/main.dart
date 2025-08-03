@@ -10,12 +10,7 @@ import 'package:messageapp/firebasesetting.dart';
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   if (kIsWeb) {
-    await Firebase.initializeApp(
-        options: const FirebaseOptions(
-            apiKey: "AIzaSyDh6Bn4cj0g3W3ODz80pmGQ8JldlCAkSBA",
-            appId: "1:406462804785:android:734fb1d168e8460f8fb610",
-            messagingSenderId: "406462804785",
-            projectId: 'untukcoding-1a3ef'));
+    await Firebase.initializeApp();
   } else {
     await Firebase.initializeApp();
   }
@@ -51,3 +46,4 @@ class MyApp extends StatelessWidget {
     );
   }
 }
+
